@@ -1,0 +1,41 @@
+2025-07-14 09:12:01 | INFO     | bot.logging_config | Logging initialised | file=logs/trading_bot_20250714.log | level=INFO
+2025-07-14 09:12:01 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop=None
+2025-07-14 09:12:01 | DEBUG    | bot.validators | Symbol validated: BTCUSDT
+2025-07-14 09:12:01 | DEBUG    | bot.validators | Side validated: BUY
+2025-07-14 09:12:01 | DEBUG    | bot.validators | Order type validated: MARKET
+2025-07-14 09:12:01 | DEBUG    | bot.validators | Quantity validated: 0.01 -> 0.01
+2025-07-14 09:12:01 | INFO     | bot.client | BinanceClient initialised | base_url=https://testnet.binancefuture.com
+2025-07-14 09:12:01 | INFO     | bot.orders | Initiating order | symbol=BTCUSDT | side=BUY | type=MARKET | qty=0.01
+2025-07-14 09:12:01 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1752485521412, 'recvWindow': 5000}
+2025-07-14 09:12:01 | DEBUG    | bot.client | ← HTTP 200 | {"orderId":4751823901,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Testnet-abc123","price":"0","avgPrice":"57823.40000","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"578.23","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1752485521896,"code":0}
+2025-07-14 09:12:01 | INFO     | bot.client | Order placed   | orderId=4751823901 status=FILLED executedQty=0.01 avgPrice=57823.40000
+2025-07-14 09:12:01 | INFO     | __main__ | CLI invoked | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500 stop=None
+2025-07-14 09:14:33 | INFO     | bot.logging_config | Logging initialised | file=logs/trading_bot_20250714.log | level=INFO
+2025-07-14 09:14:33 | INFO     | __main__ | CLI invoked | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500.00 stop=None
+2025-07-14 09:14:33 | DEBUG    | bot.validators | Symbol validated: ETHUSDT
+2025-07-14 09:14:33 | DEBUG    | bot.validators | Side validated: SELL
+2025-07-14 09:14:33 | DEBUG    | bot.validators | Order type validated: LIMIT
+2025-07-14 09:14:33 | DEBUG    | bot.validators | Quantity validated: 0.1 -> 0.1
+2025-07-14 09:14:33 | DEBUG    | bot.validators | Price validated: 3500.00 -> 3500
+2025-07-14 09:14:33 | INFO     | bot.client | BinanceClient initialised | base_url=https://testnet.binancefuture.com
+2025-07-14 09:14:33 | INFO     | bot.orders | Initiating order | symbol=ETHUSDT | side=SELL | type=LIMIT | qty=0.1 | price=3500
+2025-07-14 09:14:33 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC', 'timestamp': 1752485673201, 'recvWindow': 5000}
+2025-07-14 09:14:34 | DEBUG    | bot.client | ← HTTP 200 | {"orderId":8823017445,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-Testnet-def456","price":"3500","avgPrice":"0","origQty":"0.1","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1752485674009,"code":0}
+2025-07-14 09:14:34 | INFO     | bot.client | Order placed   | orderId=8823017445 status=NEW executedQty=0 avgPrice=0
+2025-07-14 09:16:05 | INFO     | bot.logging_config | Logging initialised | file=logs/trading_bot_20250714.log | level=INFO
+2025-07-14 09:16:05 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01 price=None stop=58000
+2025-07-14 09:16:05 | DEBUG    | bot.validators | Symbol validated: BTCUSDT
+2025-07-14 09:16:05 | DEBUG    | bot.validators | Side validated: SELL
+2025-07-14 09:16:05 | DEBUG    | bot.validators | Order type validated: STOP_MARKET
+2025-07-14 09:16:05 | DEBUG    | bot.validators | Quantity validated: 0.01 -> 0.01
+2025-07-14 09:16:05 | DEBUG    | bot.validators | Stop price validated: 58000 -> 58000
+2025-07-14 09:16:05 | INFO     | bot.client | BinanceClient initialised | base_url=https://testnet.binancefuture.com
+2025-07-14 09:16:05 | INFO     | bot.orders | Initiating order | symbol=BTCUSDT | side=SELL | type=STOP_MARKET | qty=0.01 | stopPrice=58000
+2025-07-14 09:16:05 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '58000', 'timestamp': 1752485765034, 'recvWindow': 5000}
+2025-07-14 09:16:06 | DEBUG    | bot.client | ← HTTP 200 | {"orderId":6102938847,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Testnet-ghi789","price":"0","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"58000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1752485766102,"code":0}
+2025-07-14 09:16:06 | INFO     | bot.client | Order placed   | orderId=6102938847 status=NEW executedQty=0 avgPrice=0
+2025-07-14 09:17:44 | INFO     | bot.logging_config | Logging initialised | file=logs/trading_bot_20250714.log | level=INFO
+2025-07-14 09:17:44 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=BUY type=LIMIT qty=0.005 price=None stop=None
+2025-07-14 09:17:44 | DEBUG    | bot.validators | Order type validated: LIMIT
+2025-07-14 09:17:44 | ERROR    | bot.validators | Input validation failed: Price is required for LIMIT orders.
+2025-07-14 09:17:44 | ERROR    | __main__ | Input validation failed: Price is required for LIMIT orders.
